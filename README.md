@@ -1,31 +1,37 @@
 # Website Business Skills
 
-A personal Claude plugin marketplace. It bundles custom skills so they can be
-installed in Cowork directly from this GitHub repo.
+A personal Claude plugin marketplace for creating polished websites and product interfaces.
 
-## Structure
+## Included skills
 
-```
+- **clone** — Recreate an existing UI from screenshots or a public page
+- **functional-ui** — Build dashboards, forms, settings, and other app screens
+- **marketing-ui** — Build landing pages and brand experiences
+- **gsap** — Add timeline, scroll-trigger, and SVG animation
+- **shadcn** — Build and maintain interfaces with shadcn/ui
+
+## Install in Claude Cowork
+
+1. Open Cowork → Customize → Plugins → Personal plugins → “+” → Add marketplace → Add from a repository.
+2. Use this repository URL: `https://github.com/nathanielltaylor1-sudo/website-business-skills`
+3. Install **business-tools**.
+4. Type `/` to view the available skills.
+
+After pushing changes to the default branch, choose **Update** for the marketplace to resync it.
+
+## Repository structure
+
+```text
 .claude-plugin/
-  marketplace.json          <- lists the plugin(s) in this repo
+  marketplace.json
 plugins/
   business-tools/
     .claude-plugin/
-      plugin.json           <- describes the plugin
+      plugin.json
     skills/
-      example-skill/
-        SKILL.md            <- one folder per skill
+      clone/
+      functional-ui/
+      marketing-ui/
+      gsap/
+      shadcn/
 ```
-
-## Add a new skill
-
-Create a new folder under `plugins/business-tools/skills/`, e.g.
-`skills/invoice-helper/`, containing a `SKILL.md` with `name` and `description`
-frontmatter. Commit it.
-
-## Use it in Cowork
-
-1. Cowork -> Customize -> Plugins -> Personal plugins -> "+" -> Add marketplace -> Add from a repository.
-2. Paste this repo's URL and let it sync.
-3. Browse plugins -> Install "business-tools".
-4. Type "/" to see the skills. After pushing changes, click "Update" on the marketplace to resync.
